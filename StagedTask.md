@@ -1,5 +1,6 @@
 ###StagedTask class
 The `StagedTask` class serves to create a Task that can be split up into several small operations, such as a file copy or a large download. After being added to a Controller, its method will be called repeatedly with the current iteration number as an argument.
+
 `StagedTask ( method, maxStage=10 )`
 
 Arguments
