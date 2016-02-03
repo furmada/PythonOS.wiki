@@ -1,8 +1,8 @@
 [Home](https://github.com/furmada/PythonOS/wiki)
 * `Thread` [class](https://github.com/furmada/PythonOS/wiki/Thread)
  * `Task` [class](https://github.com/furmada/PythonOS/wiki/Task)
- * `StagedTask` class
- * `ParallelTask` class
+  * `StagedTask` [class](https://github.com/furmada/PythonOS/wiki/StagedTask)
+  * `ParallelTask` [class](https://github.com/furmada/PythonOS/wiki/ParallelTask)
 * `Controller` class
 * `Application` class
 * `ApplicationList` class
