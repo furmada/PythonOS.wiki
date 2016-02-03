@@ -3,7 +3,7 @@
  * `Task` [class](https://github.com/furmada/PythonOS/wiki/Task)
   * `StagedTask` [class](https://github.com/furmada/PythonOS/wiki/StagedTask)
   * `ParallelTask` [class](https://github.com/furmada/PythonOS/wiki/ParallelTask)
-* `Controller` class
+* `Controller` [class](https://github.com/furmada/PythonOS/wiki/Controller)
 * `Application` class
 * `ApplicationList` class
 * `Notification` class
