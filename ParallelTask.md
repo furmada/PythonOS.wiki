@@ -1,5 +1,6 @@
 ###ParallelTask class
 The `ParallelTask` class instantiates a parallel thread from the method specified. This is ideal for operations that require control over loop speed. However, it comes with the disadvantage of not supporting value returns and stop control. Use with caution.
+
 `ParallelTask ( method, *additionalData )`
 
 Object Variables
