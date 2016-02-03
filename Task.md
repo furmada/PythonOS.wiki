@@ -11,5 +11,6 @@ Object Variables
 
 Methods
 
+* Inherited
 * `run ()` Runs the method specified and stores the result.
 * `getReturn ()` Gets the data returned from running the method.
