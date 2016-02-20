@@ -25,6 +25,7 @@ Documentation
   * `ErrorDialog` dialog
   * `WarningDialog` dialog
   * `YNDialog` dialog
+  * `OKCancelDialog` dialog
   * `AskDialog` dialog
   * `CustomContentDialog` dialog
  * `Overlay` class
@@ -47,3 +48,4 @@ Documentation
   * `Text` component
    * `MultiLineText` component 
   * `Image` component
+  * `Slider` component
