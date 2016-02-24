@@ -26,3 +26,9 @@ Object Variables
 * `module` The module loaded from the class path in the manifest.
 * `str file = None` The filepath to open. Used by the `files` app to pass the location of the file to open to the app.
 * `mainMethod` The method specified in the manifest. If it does not exist, it is set to `Application.dummy`.
+* `dict eventHandlers` Contains the event handler methods loaded from the manifest.
+* `Thread thread` The application's thread, used to execute the applications events as well as run the main method.
+* `AppContainer ui` The AppContainer for the application. Positioned at (0,0) and used as the root of the GUI.
+
+Methods
+
