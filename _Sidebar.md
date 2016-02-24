@@ -1,4 +1,6 @@
-[Home](https://github.com/furmada/PythonOS/wiki)
+**[Home](https://github.com/furmada/PythonOS/wiki)**
+
+[https://github.com/furmada/PythonOS/wiki/Getting-Started](Getting Started)
 
 Documentation
 
