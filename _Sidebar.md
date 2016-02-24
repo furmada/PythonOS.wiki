@@ -7,7 +7,7 @@ Documentation
   * `StagedTask` [class](https://github.com/furmada/PythonOS/wiki/StagedTask)
   * `ParallelTask` [class](https://github.com/furmada/PythonOS/wiki/ParallelTask)
 * `Controller` [class](https://github.com/furmada/PythonOS/wiki/Controller)
-* `Application` class
+* `Application` [class](https://github.com/furmada/PythonOS/wiki/Application)
 * `ApplicationList` class
 * `Notification` class
 * `NotificationQueue` class
