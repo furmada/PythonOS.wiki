@@ -15,4 +15,7 @@ Methods
 * `list getApplicationList ()` Returns the list of all application names.
 * `pushActiveApp ( app )` Places an app at the front of `activeApplications`. Called automatically by `app.activate()`.
 * `closeApp ( app=None )` Either removes the specified active app or the first one. Do not call.
-*
+* `switchLast ( app )` Do not call.
+* `Application getMostRecentActive ()` Returns the current (most recent) active application.
+* `Application getPreviousActive ()` Returns the previously active application if one exists.
+* `reloadList ()` Repopulates `applications` from the apps.json file. Use after installing/uninstalling an app.
