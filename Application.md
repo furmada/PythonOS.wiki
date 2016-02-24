@@ -31,4 +31,14 @@ Object Variables
 * `AppContainer ui` The AppContainer for the application. Positioned at (0,0) and used as the root of the GUI.
 
 Methods
+* `getModule ()` Returns the app's `module` parameter. See Object Variables -> module.
+* `chainRefresh ()` Runs `refresh ()` on the entire GUI stack.
+* `onStart ()` Called automatically on activation.
+* `loadColorScheme ()` Loads the color scheme from `parameters` and sets it as the current scheme by calling `state.getColorPalette.setScheme`.
+* `activate ()` Activates the application, pausing the currently active one.
+* `pygame.Surface getIcon ()` Returns the application's icon as a Surface.
+* `deactivate ( pause=True )` Pauses or completely closes the application and reactivates the most recent one from the stack.
+* `uninstall ()` Completely removes and uninstalls the app. Do not run while the app is active.
+
+
 
