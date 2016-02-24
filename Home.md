@@ -1,5 +1,9 @@
 Welcome to the Python OS Wiki!
 
+***
+The current release is **[Beta 1](https://github.com/furmada/PythonOS/releases/tag/v1.0-beta1)**. Report issues on the [Issues](https://github.com/furmada/PythonOS/issues) page.
+***
+
 Resources to start with:
 * Python 2 Documentation: [https://docs.python.org/2/](https://docs.python.org/2/)
 * Pygame Documentation: [http://pygame.org/docs/](http://pygame.org/docs/)
