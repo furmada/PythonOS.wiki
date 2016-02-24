@@ -1,6 +1,6 @@
 **[Home](https://github.com/furmada/PythonOS/wiki)**
 
-[https://github.com/furmada/PythonOS/wiki/Getting-Started](Getting Started)
+[Getting Started](https://github.com/furmada/PythonOS/wiki/Getting-Started)
 
 Documentation
 
