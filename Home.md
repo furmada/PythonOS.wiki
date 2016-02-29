@@ -1,7 +1,7 @@
 Welcome to the Python OS Wiki!
 
 ***
-The current release is **[Beta 12](https://github.com/furmada/PythonOS/releases/tag/v1.0-beta2)**. Report issues on the [Issues](https://github.com/furmada/PythonOS/issues) page.
+The current release is **[Beta 2](https://github.com/furmada/PythonOS/releases/tag/v1.0-beta2)**. Report issues on the [Issues](https://github.com/furmada/PythonOS/issues) page.
 ***
 
 Resources to start with:
