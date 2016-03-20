@@ -12,7 +12,7 @@ Documentation
 * `Controller` [class](https://github.com/furmada/PythonOS/wiki/Controller)
 * `Application` [class](https://github.com/furmada/PythonOS/wiki/Application)
 * `ApplicationList` [class](https://github.com/furmada/PythonOS/wiki/ApplicationList)
-* `Notification` class
+* `Notification` [class](https://github.com/furmada/PythonOS/wiki/Notification)
 * `NotificationQueue` class
 * `State` class
 * `GUI` class
