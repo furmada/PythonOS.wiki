@@ -16,6 +16,8 @@ Static Methods
 * `fullCloseApp ( app )` Fully deactivates an app and activates the most recent one from the stack.
 * `fullCloseCurrent ()` Calls `fullCloseApp` on the current active app.
 * `install ( packageloc )` Installs the app package at `packageloc` to the system. This should be a ZIP file.
+* `registerDebugApp ( path )` Adds an app to the system from `path` without a ZIP file. Useful for debugging.
+* `registerDebugAppAsk ()` Presents a folder selection dialog that pipes data to `registerDebugApp`. This is activated by long pressing the State Shell button in the About app.
 
 Object Variables
 
@@ -31,6 +33,7 @@ Object Variables
 * `dict eventHandlers` Contains the event handler methods loaded from the manifest.
 * `Thread thread` The application's thread, used to execute the applications events as well as run the main method.
 * `AppContainer ui` The AppContainer for the application. Positioned at (0,0) and used as the root of the GUI.
+* `DataStore dataStore` The DataStore for the application.
 
 Methods
 
