@@ -1,7 +1,7 @@
 Welcome to the Python OS Wiki!
 
 ***
-The current release is **[Beta 3](https://github.com/furmada/PythonOS/releases/tag/v1.0-beta3)**. Report issues on the [Issues](https://github.com/furmada/PythonOS/issues) page.
+The current release is **[v1.0](https://github.com/furmada/PythonOS/releases/tag/v1.0)**. Report issues on the [Issues](https://github.com/furmada/PythonOS/issues) page.
 ***
 If you are making your own Python OS system, you can download 3D-printable components to make a case [here](https://github.com/furmada/PythonOS/wiki/3D-Models).
 ***
