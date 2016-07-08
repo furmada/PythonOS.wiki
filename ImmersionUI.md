@@ -20,6 +20,13 @@ An example of an `app.json` that defines an ImmersionUI is below. Note that `gam
 }
 ```
 
+Object Variables
 
+* `Application application` The application associated with the IUI.
+* `method` The method to launch in immersive mode.
+* `onExit` The method to run after the immersive method exits.
 
-`
+Methods
+
+* `start ( onExit=None )` Start the immersive UI. Brings up a prompt for the user.
+* `launch ( resp )` Launches the immersive method after parsing the dialog's response.
