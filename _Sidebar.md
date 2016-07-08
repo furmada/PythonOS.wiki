@@ -23,12 +23,12 @@ _Applications and Notifications_
 	* `PermanentNotification` [class](https://github.com/furmada/PythonOS/wiki/PermanentNotification)
 * `NotificationQueue` [class](https://github.com/furmada/PythonOS/wiki/NotificationQueue)
 * `DataStore` [class](https://github.com/furmada/PythonOS/wiki/DataStore)
-* `ImmersionUI` class
+* `ImmersionUI` [class](https://github.com/furmada/PythonOS/wiki/ImmersionUI)
 
 _The State Class and Variable_
 ---
 
-* `State` class
+* `State` [class](https://github.com/furmada/PythonOS/wiki/State)
 
 _The GUI, Events, Resources, and Dialogs_
 ---
