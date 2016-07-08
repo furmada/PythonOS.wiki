@@ -4,7 +4,7 @@ __[Home](https://github.com/furmada/PythonOS/wiki)__
 
 __Documentation__
 
-*Threads and Tasks*
+_Threads and Tasks_
 ---
 
 * `Thread` [class](https://github.com/furmada/PythonOS/wiki/Thread)
@@ -14,7 +14,7 @@ __Documentation__
   		* `ParallelTask` [class](https://github.com/furmada/PythonOS/wiki/ParallelTask)
 * `Controller` [class](https://github.com/furmada/PythonOS/wiki/Controller)
 
-*Applications and Notifications*
+_Applications and Notifications_
 ---
 
 * `Application` [class](https://github.com/furmada/PythonOS/wiki/Application)
@@ -25,61 +25,67 @@ __Documentation__
 * `DataStore` class
 * `ImmersionUI` class
 
-*The State Class and Variable*
+_The State Class and Variable_
 ---
 
 * `State` class
 
-*The GUI, Events, Resources, and Dialogs*
+_The GUI, Events, Resources, and Dialogs_
 ---
 
 * `GUI` class
- * `Font` class
- * `Icons` class
- * `ColorPalette` class
- * `LongClickEvent` class
- * `IntermediateUpdateEvent` class
- * `EventQueue` class
- * `FunctionBar` class
- * `Keyboard` class
- * `Overlay` class
-  		* `Dialog` class
-  			* `OKDialog` dialog
-  			* `ErrorDialog` dialog
-  			* `WarningDialog` dialog
-  			* `YNDialog` dialog
-  			* `OKCancelDialog` dialog
-  			* `AskDialog` dialog
-  			* `CustomContentDialog` dialog
-  		* `NotificationMenu` overlay
-  		* `RecentAppSwitcher` overlay
-  		* `Selector` overlay
+
+The following classes are all under the GUI class, e.g. `Font` is actually accessed as `GUI.Font`.
+
+* `Font` class
+* `Icons` class
+* `ColorPalette` class
+* `LongClickEvent` class
+* `IntermediateUpdateEvent` class
+* `EventQueue` class
+* `FunctionBar` class
+* `Keyboard` class
+* `Overlay` class
+ * `Dialog` class
+    * `OKDialog` dialog
+    * `ErrorDialog` dialog
+    * `WarningDialog` dialog
+    * `YNDialog` dialog
+    * `OKCancelDialog` dialog
+    * `AskDialog` dialog
+    * `CustomContentDialog` dialog
+* `NotificationMenu` overlay
+    * `RecentAppSwitcher` overlay
+    * `Selector` overlay
   
 *GUI Components and Containers*
 ---
 
  * `Component` class
-  * `Container` component
-   		* `AppContainer` container
-   		* `Button` container
-   		* `KeyboardButton` container
-   		* `TextEntryField` container
-   		* `PagedContainer` container
-    		* `GriddedPagedContainer` container
-    		* `ListedPagedContainer` container
-   		* `ButtonRow` container
-   		* `ScrollableContainer` container
-    		* `ListScrollableContainer` container
-    		* `TextScrollableContainer` container
-    		* `MultiLineTextEntryField` container
-  * `Text` component
-   		* `MultiLineText` component 
-   		* `ExpandingMultiLineText` component
-  * `Image` component
-  * `Slider` component
-  * `Checkbox` component
-  * `Switch` component
-  * `Canvas` component
-  * `ScrollIndicator` component
+
+The following classes are all `Components`, they inherit from that class.
+
+* `Container` component
+ * `AppContainer` container
+ * `Button` container
+ * `KeyboardButton` container
+ * `TextEntryField` container
+ * `PagedContainer` container
+     * `GriddedPagedContainer` container
+     * `ListedPagedContainer` container
+ * `ButtonRow` container
+ * `ScrollableContainer` container
+     * `ListScrollableContainer` container
+     * `TextScrollableContainer` container
+     * `MultiLineTextEntryField` container
+* `Text` component
+ * `MultiLineText` component 
+ * `ExpandingMultiLineText` component
+* `Image` component
+* `Slider` component
+* `Checkbox` component
+* `Switch` component
+* `Canvas` component
+* `ScrollIndicator` component
   
   
