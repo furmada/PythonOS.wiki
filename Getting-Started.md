@@ -13,4 +13,4 @@ Once Python OS starts up, you will see the Home screen.
 
 ![Python OS 6 Home Screenshot](http://www.pygame.org/shots/2984.png)
 
-The "four squares" button on the lower left is the app launcher icon. Tap to open the Launcher, and long press to close the current application. Tap the clock on the lower right to open the notifications menu, and long press to open the recovery screen.
+The "overlaid squares" button on the lower left is the app launcher icon. Tap to open the Launcher, and long press to close the current application. Tap the clock on the lower right to open the notifications menu, and long press to open the recovery screen.
