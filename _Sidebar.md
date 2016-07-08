@@ -20,7 +20,7 @@ _Applications and Notifications_
 * `Application` [class](https://github.com/furmada/PythonOS/wiki/Application)
 * `ApplicationList` [class](https://github.com/furmada/PythonOS/wiki/ApplicationList)
 * `Notification` [class](https://github.com/furmada/PythonOS/wiki/Notification)
-	* `PermanentNotification` class
+	* `PermanentNotification` [class](https://github.com/furmada/PythonOS/wiki/PermanentNotification)
 * `NotificationQueue` class
 * `DataStore` class
 * `ImmersionUI` class
