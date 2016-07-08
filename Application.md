@@ -8,6 +8,7 @@ A list of all applications and running apps is accessible via `state.getApplicat
 The current running application is accessible via `state.getActiveApplication()`.
 
 Static Methods
+
 * `dummy ( *args, **kwargs )` Used as a dummy or default method in many callbacks and event handlers.
 * `getListings ()` Returns a dictionary of app listings loaded from `apps/apps.json`.
 * `chainRefreshCurrent ()` Runs the active application's `refresh` method.
@@ -17,6 +18,7 @@ Static Methods
 * `install ( packageloc )` Installs the app package at `packageloc` to the system. This should be a ZIP file.
 
 Object Variables
+
 * `dict parameters` Contains the application parameters from the `more` entry in `app.json`.
 * `str location` The location of the application on the system.
 * `str name` The name as specified in the manifest.
@@ -31,6 +33,7 @@ Object Variables
 * `AppContainer ui` The AppContainer for the application. Positioned at (0,0) and used as the root of the GUI.
 
 Methods
+
 * `getModule ()` Returns the app's `module` parameter. See Object Variables -> module.
 * `chainRefresh ()` Runs `refresh ()` on the entire GUI stack.
 * `onStart ()` Called automatically on activation.

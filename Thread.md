@@ -6,6 +6,7 @@ When the Thread is added to a Controller, it will trigger the Thread's `run` met
 `Thread ( method, **data )`
 
 Data
+
 * `onStart = ( <method> or None )`
 * `onStop = ( <method> or None )`
 * `onPause = ( <method> or None )`
