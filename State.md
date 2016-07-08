@@ -17,4 +17,39 @@ Static Methods
 Object Variables
 
 * `Application activeApplication` The object of the current app.
-* `ColorPalette colorPalette` The color palette object.
+* `ColorPalette colorPalette` The color palette provider object.
+* `Icons icons` The icon provider object.
+* `Controller threadController` The thread controller object.
+* `EventQueue eventQueue` The event queue.
+* `NotificationQueue notificationQueue` The notification queue.
+* `FunctionBar functionBar` The UI function bar, located at the bottom of the screen.
+* `Font font` The default system font.
+* `Font typingFont` The default monospace font, used for text input.
+* `ApplicationList appList` The list of all the installed apps on the system.
+* `Keyboard keyboard` The currently active keyboard.
+* `GUI gui` The GUI object, containing information about the screen size.
+
+The State class then defines a getter and setter method for each of these variables. They are listed below without description, as their names are self-explanatory.
+
+| Getter ()            | Setter ( arg )       |
+|----------------------|----------------------|
+| getActiveApplication | setActiveApplication |
+| getColorPalette      | setColorPalette      |
+| getIcons             | setIcons             |
+| getThreadController  | setThreadController  |
+| getEventQueue        | setEventQueue        |
+| getNotificationQueue | setNotificationQueue |
+| getFont              | setFont              |
+| getTypingFont        | setTypingFont        |
+| getGUI               | setGUI               |
+| getApplicationList   | setApplicationList   |
+| getFunctionBar       | setFunctionBar       |
+| getKeyboard          | setKeyboard          |
+
+### The State Shell
+
+Python OS includes an app called "State Shell" which is accessible through the About app. This is something like a terminal interface, and you can use it to debug your system. Any command you enter has the prefix `state.` prepended to it.
+
+For example, to get the current GUI refresh rate, you would type:
+
+`getGUI().update_interval`
