@@ -37,9 +37,9 @@ _The GUI, Events, Resources, and Dialogs_
 
 The following classes are all under the GUI class, e.g. `Font` is actually accessed as `GUI.Font`.
 
-* `Font` class
-* `Icons` class
-* `ColorPalette` class
+* `Font` [class](https://github.com/furmada/PythonOS/wiki/GUI.Font)
+* `Icons` [class](https://github.com/furmada/PythonOS/wiki/GUI.Icons)
+* `ColorPalette` [class](https://github.com/furmada/PythonOS/wiki/GUI.ColorPalette)
 * `LongClickEvent` class
 * `IntermediateUpdateEvent` class
 * `EventQueue` class
