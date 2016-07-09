@@ -33,7 +33,7 @@ _The State Class and Variable_
 _The GUI, Events, Resources, and Dialogs_
 ---
 
-* `GUI` class
+* `GUI` [class](https://github.com/furmada/PythonOS/wiki/GUI)
 
 The following classes are all under the GUI class, e.g. `Font` is actually accessed as `GUI.Font`.
 
