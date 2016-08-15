@@ -1,7 +1,7 @@
 Welcome to the Python OS Wiki!
 
 ***
-The current release is **[v1.0](https://github.com/furmada/PythonOS/releases/tag/v1.0)**. Report issues on the [Issues](https://github.com/furmada/PythonOS/issues) page.
+The current release is **[v1.01](https://github.com/furmada/PythonOS/releases/tag/v1.01)**. Report issues on the [Issues](https://github.com/furmada/PythonOS/issues) page.
 ***
 If you are making your own Python OS system, you can download 3D-printable components to make a case [here](https://github.com/furmada/PythonOS/wiki/3D-Models).
 ***
@@ -18,3 +18,6 @@ Interesting features
 * A complete, event driven GUI toolkit.
 * A touchscreen keyboard.
 * Much more!
+
+If you enjoy using Python OS, please consider a donation to help fund development.
+[![](https://www.paypalobjects.com/en_US/i/btn/btn_donateCC_LG.gif)](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=D3S2P7GMS8MZJ)
